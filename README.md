@@ -52,8 +52,8 @@ PowerShell     	22 分钟               	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-b4feb536e28f.png">
-  <img src="images/commit-trend-light-460c59ed1156.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-d4b98b3b8d75.png">
+  <img src="images/commit-trend-light-8094b8e4d1b5.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ PowerShell     	22 分钟               	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月04日 01:43:04 (UTC+8)
+**最后更新**: 2026年12月04日 18:04:22 (UTC+8)
 
