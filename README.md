@@ -53,8 +53,8 @@ Mdc            	0 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-6f5e82ccd62c.png">
-  <img src="images/commit-trend-light-119676a884e3.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-d8ca1cd29a91.png">
+  <img src="images/commit-trend-light-9cb22d762b32.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -67,5 +67,5 @@ Mdc            	0 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月07日 06:34:14 (UTC+8)
+**最后更新**: 2026年12月07日 13:36:45 (UTC+8)
 
