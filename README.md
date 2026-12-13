@@ -52,8 +52,8 @@ Tex            	4 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-4c9382769d1b.png">
-  <img src="images/commit-trend-light-fad7d9d01efa.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-3181113f09b8.png">
+  <img src="images/commit-trend-light-5525cb9fe011.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ Tex            	4 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月13日 07:35:42 (UTC+8)
+**最后更新**: 2026年12月13日 19:05:44 (UTC+8)
 
