@@ -18,10 +18,10 @@
 
 ```
 💬 编程语言: 
-JSON           	33 小时 53 分钟         	███████████████████████████████████████████░░░░░░░	86.82 %
-Python         	3 小时 10 分钟          	████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	8.14 %
-Markdown       	51 分钟               	█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	2.21 %
-Rust           	27 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	1.18 %
+JSON           	33 小时 40 分钟         	███████████████████████████████████████████░░░░░░░	86.26 %
+Python         	3 小时 20 分钟          	████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	8.54 %
+Markdown       	55 分钟               	█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	2.38 %
+Rust           	27 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	1.17 %
 Tex            	17 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.75 %
 Vue            	11 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.48 %
 TypeScript     	4 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.21 %
@@ -32,16 +32,16 @@ Other          	1 分钟                	░░░░░░░░░░░░░
 总计 39 小时 2 分钟
 
 📝 代码统计: 
-总代码行数 (LOC)      420,234 行
-提交次数               42 次
-活跃仓库数             4 个
+总代码行数 (LOC)      422,780 行
+提交次数               43 次
+活跃仓库数             5 个
 ```
 
 ###  📊 **编程语言占比**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-b51edcdbca1f.png">
-  <img src="images/language-pie-light-1d77027a61a3.png" alt="编程语言占比" width="600">
+  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-6bd66131e32f.png">
+  <img src="images/language-pie-light-d1de5ac7a09b.png" alt="编程语言占比" width="600">
 </picture>
 
 ###  📊 **主页浏览量**
@@ -52,8 +52,8 @@ Other          	1 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-c1df5fbc8883.png">
-  <img src="images/commit-trend-light-6f65b7b396b8.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-6db39bf3b188.png">
+  <img src="images/commit-trend-light-33db6801e2fe.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ Other          	1 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月19日 01:13:58 (UTC+8)
+**最后更新**: 2026年12月19日 07:16:51 (UTC+8)
 
