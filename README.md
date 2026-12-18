@@ -18,10 +18,10 @@
 
 ```
 💬 编程语言: 
-JSON           	33 小时 51 分钟         	██████████████████████████████████████████████░░░░	92.27 %
-Python         	2 小时 17 分钟          	███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	6.26 %
-Tex            	13 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.60 %
-Markdown       	12 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.56 %
+JSON           	37 小时 15 分钟         	██████████████████████████████████████████████░░░░	92.27 %
+Python         	2 小时 31 分钟          	███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	6.26 %
+Tex            	14 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.60 %
+Markdown       	13 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.56 %
 JavaScript     	3 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.15 %
 TypeScript     	1 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.07 %
 Bib            	1 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.05 %
@@ -29,19 +29,19 @@ Other          	0 分钟                	░░░░░░░░░░░░░
 PowerShell     	0 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.02 %
 
 ⏱️ 使用电脑时间: 
-总计 36 小时 41 分钟
+总计 40 小时 23 分钟
 
 📝 代码统计: 
-总代码行数 (LOC)      692,033 行
-提交次数               37 次
+总代码行数 (LOC)      692,060 行
+提交次数               39 次
 活跃仓库数             4 个
 ```
 
 ###  📊 **编程语言占比**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-3869571ca7a7.png">
-  <img src="images/language-pie-light-da0e5b81e456.png" alt="编程语言占比" width="600">
+  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-0e526da31270.png">
+  <img src="images/language-pie-light-f19d9485868c.png" alt="编程语言占比" width="600">
 </picture>
 
 ###  📊 **主页浏览量**
@@ -52,8 +52,8 @@ PowerShell     	0 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-e67165536483.png">
-  <img src="images/commit-trend-light-740c82b2b057.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-7dde50e7b719.png">
+  <img src="images/commit-trend-light-0cab8dfbc3f2.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ PowerShell     	0 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月18日 11:31:35 (UTC+8)
+**最后更新**: 2026年12月18日 18:14:37 (UTC+8)
 
