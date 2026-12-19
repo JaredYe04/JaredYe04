@@ -18,13 +18,13 @@
 
 ```
 💬 编程语言: 
-JSON           	33 小时 40 分钟         	███████████████████████████████████████████░░░░░░░	86.26 %
-Python         	3 小时 20 分钟          	████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	8.54 %
+JSON           	33 小时 38 分钟         	███████████████████████████████████████████░░░░░░░	86.17 %
+Python         	3 小时 19 分钟          	████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	8.53 %
 Markdown       	55 分钟               	█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	2.38 %
 Rust           	27 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	1.17 %
-Tex            	17 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.75 %
+Tex            	17 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.74 %
 Vue            	11 分钟               	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.48 %
-TypeScript     	4 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.21 %
+TypeScript     	7 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.32 %
 JavaScript     	3 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.16 %
 Other          	1 分钟                	░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	0.05 %
 
@@ -32,16 +32,16 @@ Other          	1 分钟                	░░░░░░░░░░░░░
 总计 39 小时 2 分钟
 
 📝 代码统计: 
-总代码行数 (LOC)      422,780 行
-提交次数               43 次
-活跃仓库数             5 个
+总代码行数 (LOC)      423,213 行
+提交次数               44 次
+活跃仓库数             6 个
 ```
 
 ###  📊 **编程语言占比**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-6bd66131e32f.png">
-  <img src="images/language-pie-light-d1de5ac7a09b.png" alt="编程语言占比" width="600">
+  <source media="(prefers-color-scheme: dark)" srcset="images/language-pie-dark-dfb29070131b.png">
+  <img src="images/language-pie-light-c87a86035af1.png" alt="编程语言占比" width="600">
 </picture>
 
 ###  📊 **主页浏览量**
@@ -52,8 +52,8 @@ Other          	1 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-c0a0811f5ad7.png">
-  <img src="images/commit-trend-light-ca5c5ba08874.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-1f78a658bd6a.png">
+  <img src="images/commit-trend-light-e8f1e503a920.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ Other          	1 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月19日 11:27:04 (UTC+8)
+**最后更新**: 2026年12月19日 17:48:46 (UTC+8)
 
