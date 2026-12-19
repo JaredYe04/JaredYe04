@@ -52,8 +52,8 @@ Other          	1 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-6db39bf3b188.png">
-  <img src="images/commit-trend-light-33db6801e2fe.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-c0a0811f5ad7.png">
+  <img src="images/commit-trend-light-ca5c5ba08874.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ Other          	1 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月19日 07:16:51 (UTC+8)
+**最后更新**: 2026年12月19日 11:27:04 (UTC+8)
 
