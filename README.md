@@ -52,8 +52,8 @@ TypeScript     	4 分钟                	░░░░░░░░░░░░░
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-6cc475529a3f.png">
-  <img src="images/commit-trend-light-2b14d18731b3.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-77cf991bfa46.png">
+  <img src="images/commit-trend-light-a34665e81b4e.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ TypeScript     	4 分钟                	░░░░░░░░░░░░░
 
 ---
 
-**最后更新**: 2026年12月22日 04:40:59 (UTC+8)
+**最后更新**: 2026年12月22日 13:03:52 (UTC+8)
 
