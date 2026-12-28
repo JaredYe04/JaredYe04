@@ -53,8 +53,8 @@ Markdown       	3 小时 0 分钟           	██░░░░░░░░░�
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-330835abbc79.png">
-  <img src="images/commit-trend-light-b05c3cd8ad1b.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-5935033c50ba.png">
+  <img src="images/commit-trend-light-5ce3df180217.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -67,5 +67,5 @@ Markdown       	3 小时 0 分钟           	██░░░░░░░░░�
 
 ---
 
-**最后更新**: 2026年12月28日 07:25:41 (UTC+8)
+**最后更新**: 2026年12月28日 12:10:38 (UTC+8)
 
