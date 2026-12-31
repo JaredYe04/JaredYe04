@@ -52,8 +52,8 @@ C#             	1 小时 10 分钟          	░░░░░░░░░░░�
   📈 **过去30天提交趋势**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-ecb813b5b29f.png">
-  <img src="images/commit-trend-light-eef1eb48f3c1.png" alt="提交趋势图" width="1000">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commit-trend-dark-79befd7f7a45.png">
+  <img src="images/commit-trend-light-4cd436fd3949.png" alt="提交趋势图" width="1000">
 </picture>
 
 
@@ -66,5 +66,5 @@ C#             	1 小时 10 分钟          	░░░░░░░░░░░�
 
 ---
 
-**最后更新**: 2026年12月31日 02:56:23 (UTC+8)
+**最后更新**: 2026年12月31日 08:48:19 (UTC+8)
 
